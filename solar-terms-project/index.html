@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+
+
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>二十四节气数据可视化</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>二十四节气与气候变化</h1>
+        <div id="chart-container"></div>
+        <div class="info-panel">
+            <h3 id="term-name">请选择节气</h3>
+            <p id="term-date">日期：</p>
+            <p id="term-temperature">平均气温：</p>
+            <p id="term-activity">农事活动：</p>
+            <p id="term-custom">传统习俗：</p>
+        </div>
+    </div>
+    
+    <script src="data.js"></script>
+    <script src="chart.js"></script>
+</body>
+</html>

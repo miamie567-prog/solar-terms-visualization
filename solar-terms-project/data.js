@@ -1,0 +1,27 @@
+// 二十四节气数据
+const solarTermsData = [
+    { name: '立春', date: '2月3-5日', temperature: 5, precipitation: 25, farming: '春耕准备', custom: '吃春饼、迎春' },
+    { name: '雨水', date: '2月18-20日', temperature: 8, precipitation: 35, farming: '施肥、防虫', custom: '回娘家' },
+    { name: '惊蛰', date: '3月5-7日', temperature: 12, precipitation: 45, farming: '春耕开始', custom: '祭白虎、打小人' },
+    { name: '春分', date: '3月20-22日', temperature: 15, precipitation: 55, farming: '播种早稻', custom: '立蛋、祭日' },
+    { name: '清明', date: '4月4-6日', temperature: 18, precipitation: 65, farming: '种植瓜豆', custom: '扫墓、踏青' },
+    { name: '谷雨', date: '4月19-21日', temperature: 20, precipitation: 75, farming: '播种棉花', custom: '喝谷雨茶' },
+    { name: '立夏', date: '5月5-7日', temperature: 25, precipitation: 80, farming: '田间管理', custom: '吃立夏饭' },
+    { name: '小满', date: '5月20-22日', temperature: 28, precipitation: 90, farming: '除草防虫', custom: '祭车神' },
+    { name: '芒种', date: '6月5-7日', temperature: 30, precipitation: 100, farming: '收麦种稻', custom: '送花神' },
+    { name: '夏至', date: '6月21-22日', temperature: 32, precipitation: 120, farming: '夏收夏种', custom: '吃面条、祭祖' },
+    { name: '小暑', date: '7月6-8日', temperature: 33, precipitation: 140, farming: '防暑抗旱', custom: '吃饺子' },
+    { name: '大暑', date: '7月22-24日', temperature: 35, precipitation: 160, farming: '抗旱排涝', custom: '喝伏茶、晒伏姜' },
+    { name: '立秋', date: '8月7-9日', temperature: 33, precipitation: 130, farming: '秋播准备', custom: '贴秋膘' },
+    { name: '处暑', date: '8月22-24日', temperature: 30, precipitation: 110, farming: '收割早稻', custom: '放河灯' },
+    { name: '白露', date: '9月7-9日', temperature: 25, precipitation: 90, farming: '收获秋粮', custom: '喝白露茶' },
+    { name: '秋分', date: '9月22-24日', temperature: 22, precipitation: 70, farming: '秋收秋种', custom: '祭月' },
+    { name: '寒露', date: '10月8-9日', temperature: 18, precipitation: 50, farming: '种麦摘棉', custom: '赏菊、登高' },
+    { name: '霜降', date: '10月23-24日', temperature: 15, precipitation: 40, farming: '收获存储', custom: '吃柿子' },
+    { name: '立冬', date: '11月7-8日', temperature: 10, precipitation: 30, farming: '储藏蔬菜', custom: '吃饺子' },
+    { name: '小雪', date: '11月22-23日', temperature: 5, precipitation: 20, farming: '农闲副业', custom: '腌菜' },
+    { name: '大雪', date: '12月6-8日', temperature: 2, precipitation: 15, farming: '防冻保苗', custom: '进补' },
+    { name: '冬至', date: '12月21-23日', temperature: 0, precipitation: 10, farming: '休耕积肥', custom: '吃饺子、祭祖' },
+    { name: '小寒', date: '1月5-7日', temperature: -2, precipitation: 8, farming: '防寒防冻', custom: '吃菜饭' },
+    { name: '大寒', date: '1月20-21日', temperature: -4, precipitation: 5, farming: '准备春耕', custom: '吃年糕' }
+];
